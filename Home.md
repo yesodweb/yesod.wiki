@@ -11,7 +11,7 @@ This wiki is what you make of it! Please link out from here to [[Blog Posts|Blog
 # General docs
 
   * [[FAQ|faq]]
-  * [[Cookbook|Cookbook]]
+  * [Cookbook](https://github.com/yesodweb/yesod-cookbook)
   * [[Yesod Tutorial|yesod_tutorial]]: Learn by example
   * [[Persistent entity syntax]]
 
@@ -34,7 +34,7 @@ After the first tutorials (the one above and the tutorial on the first page "tut
   * [[Hamlet]]
 
 # Find Code
-  * [[Useful snippets|Snippets]]
+  * [Useful snippets|Snippets]]
   * [[Libraries|Yesod Libraries]]
   * [[Other web frameworks that use WAI|WAI web frameworks]]
 
