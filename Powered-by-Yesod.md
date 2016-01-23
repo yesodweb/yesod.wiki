@@ -57,7 +57,7 @@ The following sites are powered by Yesod. Feel free to add your own to the list:
 * [DoHaskell](http://www.dohaskell.com): A site collecting and tagging resources for learning the Haskell programming language ([github](https://github.com/mitchellwrosen/dohaskell)).
 * [glot.io](https://glot.io/): A pastebin with runnable snippets ([github](https://github.com/prasmussen/glot-www)).
 * [slnk.me](https://slnk.me/): A URL shortener.
-* [Business-Clicks.de](http://www.business-clicks.de) uses Yesod to store, display and filter [prices of German online printing services](http://www.business-clicks.de/preisvergleich-druckprodukte).
+* [Business-Clicks.de](http://www.business-clicks.de) uses Yesod to store, display and filter [exemplary prices of German online printing services](http://www.business-clicks.de/preisvergleich-druckprodukte).
 
 ## Personal web sites
 
