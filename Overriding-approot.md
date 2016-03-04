@@ -27,8 +27,26 @@ approot = ApprootMaster $ appRoot . appSettings
 
 ### Approot based on request
 
-This will get the approot from the request header host field:
+This will use the approot from appSettings but fall back to the http `host` header field
+```haskell
+approot = ApprootRequest $ \app req ->
+    case appRoot $ appSettings app of
+        Nothing -> getApprootText guessApproot app req
+        Just root -> root
+```
+`app` here is the master site and `req` is the request.
 
+
+***
+
+This will get the approot from the request header `host` field:
+```haskell
+approot = guessApproot
+```
+
+***
+
+Same as above but instead of guessing if links should be https(based on the `X-Forwarded-Proto` header for example) will only make links `https://` if the connection is actually secure.
 ```haskell
 import Network.Wai (requestHeaderHost, isSecure)
 
@@ -37,4 +55,3 @@ approot = ApprootRequest $ \_ r -> maybe ""
     (requestHeaderHost r)
 ```
 
-The first and unused parameter here is the master site.
