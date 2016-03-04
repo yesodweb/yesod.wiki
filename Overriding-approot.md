@@ -17,7 +17,7 @@ Note absence of trailing slash
 approot = ApprootStatic "http://localhost"
 ```
 
-### Scaffolding
+### Approot from master settings
 
 Get a static application root from runtime configuration stored in the foundation datatype:
 
