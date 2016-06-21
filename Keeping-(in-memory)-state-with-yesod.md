@@ -14,7 +14,7 @@ It's actually very simply: Just put it into the yesod foundation type. Your Hand
 
 # Example: Counting requests
 
-As we did with [[Keeping (in memory) state with warp]], let's count the number of requests using an IORef. For that, we only need to slightly modify the [Hello World Example](http://www.yesodweb.com/book/basics). "-- (n)" indicates a that there's something that I want to comment on below.
+As we did with [[Keeping (in memory) state with warp]], let's count the number of requests using an IORef. For that, we only need to slightly modify the [Hello World Example](http://www.yesodweb.com/book/basics). "-- (n)" indicates that there's something that I want to comment on below.
 
 ```haskell
 {-# LANGUAGE TypeFamilies, QuasiQuotes, MultiParamTypeClasses,
@@ -50,7 +50,7 @@ main = do
 
 So let's go through this step by step:
 
-0. `HelloWorld` is our foundation type. We use record syntax to name the field `counter` appropriately. This makes it easier extend the foundation type further (e.g. adding a second counter that counts something else).
+0. `HelloWorld` is our foundation type. We use record syntax to name the field `counter` appropriately. This makes it easier to extend the foundation type further (e.g. adding a second counter that counts something else).
 
 1. In the main function, the very first thing we do is to create a new `IORef` and store it in `counter`. We need to use `<-` because `newIoRef` returns an `IO IORef a`, but we want to access the `IORef a` inside an IO monad. This makes sense: `newIORef 0` returns different IORefs on every call, that is expressed by that return type.
 
@@ -60,15 +60,15 @@ So let's go through this step by step:
 
 4. The first thing `getCounterR` does is get the `HelloWorld` instance we created in `main`. As `getYesod` returns a Handler monad, we use `<-` to directly access the `HelloWorld` inside that monad.
 
-5. We then call `incCount` on the `counter` (which is an IORef Integer) stored in `HelloWorld`. This functions increments the counter by one and returns the old value. For that, it uses `atomicModifyIORef`, which does this modification in a thread-safe manner. The function returns a tuple: The first element of the tuple is the new state, the second element of the tuple is the state returned. Here, it is the count before incrementing. Thus, for the first request this returns 0, for the second 1, for the third it returns 2, etc.
+5. We then call `incCount` on the `counter` (which is an IORef Integer) stored in `HelloWorld`. This function increments the counter by one and returns the old value. For that, it uses `atomicModifyIORef`, which does this modification in a thread-safe manner. The function returns a tuple: The first element of the tuple is the new state, the second element of the tuple is the state returned. Here, it is the count before incrementing. Thus, for the first request this returns 0, for the second 1, for the third it returns 2, etc.
 
 6. The result of incCount is lifted into the `Handler` monad, so that we can call `<-` on it and treat it as an Integer inside the monad.
 
-7. We print "Sending Response $count" to the standard output
+7. We print "Sending Response $count" to the standard output.
 
 8. And use the count variable inside whamlet. That's it!
 
-You should be able to compile & run this program using (asusming it's called yesod-counter.hs):
+You should be able to compile & run this program using (assuming it's called yesod-counter.hs):
 
     ghc yesod-counter.hs && ./yesod-counter
 
