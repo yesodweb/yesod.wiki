@@ -1,3 +1,5 @@
+**[WARNING] Yesod Cookbook has moved [to a new place](https://github.com/yesodweb/yesod-cookbook). Please contribute there.** 
+
 There may be scenarios in which you may want to connect to an
 additional existing database apart from your own application database.
 

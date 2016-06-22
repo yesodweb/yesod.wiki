@@ -1,3 +1,5 @@
+**[WARNING] Yesod Cookbook has moved [to a new place](https://github.com/yesodweb/yesod-cookbook). Please contribute there.** 
+
 ```haskell
 -- This example shows how you can perform routing based on the domain name.
 -- Normal stuff up here...

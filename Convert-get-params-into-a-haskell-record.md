@@ -1,3 +1,6 @@
+
+**[WARNING] Yesod Cookbook has moved [to a new place](https://github.com/yesodweb/yesod-cookbook). Please contribute there.** 
+
  Lookup content will take a list of values and parse them
     with a transformer into the right values.  Then will map them
     into a JSON Object.

@@ -1,3 +1,5 @@
+**[WARNING] Yesod Cookbook has moved [to a new place](https://github.com/yesodweb/yesod-cookbook). Please contribute there.** 
+
 # Change the order of form fields
 
 If you have an applicative form, but you don't want the form fields to be displayed in the same order as the field of your data type, then a lambda is the easiest solution:

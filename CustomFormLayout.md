@@ -1,3 +1,5 @@
+**[WARNING] Yesod Cookbook has moved [to a new place](https://github.com/yesodweb/yesod-cookbook). Please contribute there.** 
+
 # Custom form layout
 
 Use monadic forms to get full control over the form layout. Here's a simple example. The html argument is used to add extra fields to the form, for POST forms this is a hidden nonce field to prevent cross-site request forgery.

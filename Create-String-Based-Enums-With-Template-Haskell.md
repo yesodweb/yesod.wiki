@@ -1,3 +1,5 @@
+**[WARNING] Yesod Cookbook has moved [to a new place](https://github.com/yesodweb/yesod-cookbook). Please contribute there.** 
+
 The following is some code to generate string based enums, like countries, sectors and currencies, using Template Haskell.
 
 The aim is to have a simple way to declare the enumeration constructors and values, and have Template Haskell generate the data type, appropriate constructors, Show and Read instances.

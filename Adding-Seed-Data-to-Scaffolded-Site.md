@@ -1,3 +1,5 @@
+**[WARNING] Yesod Cookbook has moved [to a new place](https://github.com/yesodweb/yesod-cookbook). Please contribute there.** 
+
 # Adding Seed data to a Scaffolded Site
 This describes how to create a small executable to add data to a database in a scaffolded Yesod application. The description is based on persistent >= 2.0 and PostgreSQL.
 

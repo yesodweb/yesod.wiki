@@ -1,3 +1,5 @@
+**[WARNING] Yesod Cookbook has moved [to a new place](https://github.com/yesodweb/yesod-cookbook). Please contribute there.** 
+
 This example shows how to upload image files to the server and manage the uploads in a database. Each image can be deleted as well.
 
 ```haskell

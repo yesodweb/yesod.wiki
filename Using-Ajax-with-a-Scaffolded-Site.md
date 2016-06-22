@@ -1,3 +1,5 @@
+**[WARNING] Yesod Cookbook has moved [to a new place](https://github.com/yesodweb/yesod-cookbook). Please contribute there.** 
+
 # Using Ajax with a Scaffolded Site
 
 A common scenario is that part of an application requires Ajax, while the rest is based on dynamically generated HTML.  The core functionality of Yesod includes everything you need to implement this, but the scaffolding leans more towards the HTML side, especially in its handling of login and its reporting of errors.  However, the default functions can easily be overridden with more general ones which handle Ajax properly.  This article explains how.

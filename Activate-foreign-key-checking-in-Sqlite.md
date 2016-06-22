@@ -1,3 +1,5 @@
+**[WARNING] Yesod Cookbook has moved [to a new place](https://github.com/yesodweb/yesod-cookbook). Please contribute there.** 
+
 *Updated for the Yesod 1.4.3.3 scaffolding*
 
 In SQLite, foreign keys checks [are not enabled by default](https://www.sqlite.org/foreignkeys.html#fk_enable). Instead, they must be enabled on a per-connection basis by issuing a PRAGMA command, like so:

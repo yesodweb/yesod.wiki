@@ -1,3 +1,5 @@
+**[WARNING] Yesod Cookbook has moved [to a new place](https://github.com/yesodweb/yesod-cookbook). Please contribute there.** 
+
 # Require input for a Maybe field
 
 If you have a data with a Maybe field, but you still require that the user enters a value, you can make it a required field like this:

@@ -1,3 +1,5 @@
+**[WARNING] Yesod Cookbook has moved [to a new place](https://github.com/yesodweb/yesod-cookbook). Please contribute there.** 
+
 Here is some example sphinx search code that works on Yesod 1.1 and Sphinx 0.6
 https://gist.github.com/4100838
 

@@ -1,3 +1,5 @@
+**[WARNING] Yesod Cookbook has moved [to a new place](https://github.com/yesodweb/yesod-cookbook). Please contribute there.** 
+
 The simplest way to serve static files. This is a clean example without the other features in the scaffolded site.
 
 ```haskell

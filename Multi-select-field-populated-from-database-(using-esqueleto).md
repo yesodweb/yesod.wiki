@@ -1,3 +1,5 @@
+**[WARNING] Yesod Cookbook has moved [to a new place](https://github.com/yesodweb/yesod-cookbook). Please contribute there.** 
+
 This is an optimized version of [Multi select field populated from database](Multi select field populated from database), using the new [esqueleto](http://hackage.haskell.org/packages/archive/esqueleto/latest/doc/html/Database-Esqueleto.html) library for Persistent.
 
 Created with esqueleto v.0.2.4.

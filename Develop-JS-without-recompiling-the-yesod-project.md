@@ -1,3 +1,5 @@
+**[WARNING] Yesod Cookbook has moved [to a new place](https://github.com/yesodweb/yesod-cookbook). Please contribute there.** 
+
 Normally yesod pulls in julius files at compile time.  If you make changes to your javascript and you want to test them in the yesod project, you have to recompile to make it pull the code in again.  While desirable and convenient for production use, this makes for a tedious wait for every javascript change at development time.  
 
 Here's an example of forcing the javascript to load anew each time the page is loaded.  For this page, in the templates directory there is a playback.hamlet and playback.julius file.  When I make changes to the playback.julius, on reload the page will have the new changes, without having to recompile the yesod project.  

@@ -1,3 +1,5 @@
+**[WARNING] Yesod Cookbook has moved [to a new place](https://github.com/yesodweb/yesod-cookbook). Please contribute there.** 
+
 This example was orginal posted by Michael Snoyman, see [http://permalink.gmane.org/gmane.comp.lang.haskell.yesod/323](http://permalink.gmane.org/gmane.comp.lang.haskell.yesod/323)
 
 See also the extended cookbook [[File upload saving files to server|Cookbook/File upload saving files to server]].

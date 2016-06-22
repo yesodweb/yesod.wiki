@@ -1,3 +1,5 @@
+**[WARNING] Yesod Cookbook has moved [to a new place](https://github.com/yesodweb/yesod-cookbook). Please contribute there.** 
+
 Here's a simple setup for initializing Persistent connection pool using scaffolded database settings and running queries but without Foundation-setup. 
 
 ```haskell

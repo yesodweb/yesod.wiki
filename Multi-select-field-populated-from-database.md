@@ -1,3 +1,5 @@
+**[WARNING] Yesod Cookbook has moved [to a new place](https://github.com/yesodweb/yesod-cookbook). Please contribute there.** 
+
 Example of a product list where each product optionally has multiple categories (through a many-to-many relationship, using a linker table.
 
 This example shows how to fill a multi select box with values from the Category table, and use the selected values to create a new Product.
