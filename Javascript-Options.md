@@ -8,7 +8,7 @@ There is prior art for Julius: [jmacro](http://hackage.haskell.org/package/jmacr
 The most robust and portable approach is to use one of the above javascript template tools and integrate with an existing javascript framework.
 
 * AngularJS
-* [Montage](http://hackological.com/blog/?p=5)
+* [Montage](http://montagestudio.com/montagejs/)
 * ReactJS (Note: [Hom](https://github.com/arianvp/Hom) ReactJS for Haskell
 * [Virtual DOM Bindings](https://github.com/ghcjs/ghcjs-vdom) may be worth looking at
 
