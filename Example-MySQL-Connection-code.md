@@ -38,4 +38,5 @@ main :: IO ()
 main = runStderrLoggingT $ withMySQLPool connectionInfo 10 $ \pool -> liftIO $ do
          flip runSqlPersistMPool pool $ do
            printMigration migrateAll
+           runMigration migrateAll
 ```
