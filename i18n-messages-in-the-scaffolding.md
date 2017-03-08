@@ -4,4 +4,6 @@ The scaffolding used to include a messages folder for i18n messages. However, si
 2. Create a directory "messages".
 3. Create a file "messages/en.msg" with the following dummy content: `Hello: Hello`.
 
-Then it will be possible to refer to the message in Hamlet templates with `_{MsgHello}`
+Then it will be possible to refer to the message in Hamlet templates with `_{MsgHello}`.
+
+You can find comprehensive overview of messages in ["Internationalization" article](http://www.yesodweb.com/book/internationalization) on Yesod web site.
