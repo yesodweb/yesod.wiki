@@ -32,7 +32,7 @@ Yesod applications that you can run locally.
 ## Sites
 
 The following sites are powered by Yesod. Feel free to add your own to the list:
-
+* [Haskell-Serbia](http://haskell-serbia/): Serbian Haskell community
 * [Budzu](http://budzu.com): Cannabis information site featuring user submitted prices
 * [Weedreporter](http://weedreporter.com): News site featuring cannabis news
 * [Snowdrift.coop](https://snowdrift.coop/): sustainable funding for open source projects
