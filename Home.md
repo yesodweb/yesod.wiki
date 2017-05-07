@@ -34,7 +34,7 @@ After the first tutorials (the one above and the tutorial on the first page "tut
   * [[Hamlet]]
 
 # Find Code
-  * [Useful snippets|Snippets]]
+  * [[Useful snippets|Snippets]]
   * [[Libraries|Yesod Libraries]]
   * [[Other web frameworks that use WAI|WAI web frameworks]]
 
