@@ -1,9 +1,9 @@
 ## Running database and handler actions from GHCI
 
-Use `cabal repl` to start a GHCi session:
+Use `stack ghci` to start a GHCi session:
 
 ```
-cabal repl
+stack ghci
 ```
 
 The `Application` module of the scaffolding provides the [`db` and `handler` functions](https://github.com/yesodweb/yesod-scaffold/blob/bb7897b67021f42aa38c7f2fedd03be81f8980c9/Application.hs#L161-L171) to run database requests and `Handler` actions from the REPL:
@@ -40,10 +40,10 @@ foo xs =
     in ys ++ zs
 ```
 
-Start a GHCi session with `cabal repl`:
+Start a GHCi session with `stack ghci`:
 
 ```
-cabal repl
+stack ghci
 ```
 
 Set the module to be interpreted:
