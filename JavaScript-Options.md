@@ -17,7 +17,7 @@ The most robust and portable approach is to use one of the above JavaScript temp
 
 Fay is a new alternative that we would love to hear some experience reports about.
 
-* [Fay, Haskell code translated to JS](http://fay-lang.org/). Upside: produces a small amount of understandable JavaScript. Downside: only a subset of Haskell is supported.
+* [Fay, Haskell code translated to JS](https://github.com/faylang/fay/wiki). Upside: produces a small amount of understandable JavaScript. Downside: only a subset of Haskell is supported.
 * [UHC js compiler](http://www.haskell.org/haskellwiki/The_JavaScript_Problem#UHC). Downsides: alpha, not completely integrated with cabal, not GHC.
 * [ghcjs](https://github.com/pedromartins/ghcjs) - [example Yesod app](https://github.com/hamishmack/yesod-slides) - directly compile ghc core to JavaScript. Downside: produces large amounts of JavaScript.
 * [PureScript](http://www.purescript.org) - small, strongly typed, very similar to Haskell. Downside: not actually Haskell. Maybe worth looking at [Purescript Virtual DOM](https://github.com/purescript-contrib/purescript-virtual-dom) , similar FRP-style thing to ReactJS.
