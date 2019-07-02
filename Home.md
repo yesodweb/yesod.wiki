@@ -13,7 +13,7 @@ This wiki is what you make of it! Please link out from here to [[Blog Posts|Blog
   * [[FAQ|faq]]
   * [Cookbook](https://github.com/yesodweb/yesod-cookbook)
   * [[Yesod Tutorial|yesod_tutorial]]: Learn by example
-  * [[Persistent entity syntax]]
+  * [Persistent entity syntax](https://github.com/yesodweb/persistent/blob/master/docs/Persistent-entity-syntax.md)
 
 # Beginner's section
 
