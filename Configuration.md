@@ -12,6 +12,17 @@ Using environment variables is optional, but gives you the flexibility to overri
 
 See http://12factor.net/config for more on this topic.
 
+### Handling unset environment variables in application code
+
+If the behavior when the environment variable is unset is more complex than a default value, you can handle it directly in Haskell.  The yaml names the environment variable, but does not provide a default value, like so:
+
+```yaml
+port: "_env:LOCALHOST_PORT"
+```
+
+If the environment variable is not set, the `port` key will not be present in the JSON, so application code must handle this possibility.  For example, this can be used to implement cascades, where one variable overrides another, and the application falls back to another variable if the overriding variable is unset.
+
+
 ### Parsing numeric values as Strings
 
 If your default value is numeric (e.g. `"_env:PORT:3000"`), it will be parsed as a Number. If you need it to be parsed as a String, wrap it in single quotes:
