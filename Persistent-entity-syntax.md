@@ -1,0 +1,1 @@
+see the persistent wiki: https://github.com/yesodweb/persistent/tree/master/docs#wiki
