@@ -62,7 +62,6 @@ The following sites are powered by Yesod. Feel free to add your own to the list:
 * [SYAKERAKE](https://www.syakerake.jp/) Game posting / sales service.
 * [flatmap.io](http://www.flatmap.io/) IT job search based on geo and technology ([github](https://github.com/vadimbakaev/flatmap.io))
 * [roccaprataia.eu](https://www.roccaprataia.eu/) Small-business site build on the yesod/postgres template.
-.
 
 ## Personal web sites
 
