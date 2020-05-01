@@ -60,7 +60,9 @@ The following sites are powered by Yesod. Feel free to add your own to the list:
 * [slnk.me](https://slnk.me/): A URL shortener.
 * [Business-Clicks.de](http://www.business-clicks.de) uses Yesod to store, display and filter [exemplary prices of German online printing services](http://www.business-clicks.de/preisvergleich-druckprodukte).
 * [SYAKERAKE](https://www.syakerake.jp/) Game posting / sales service.
-* [flatmap.io](http://www.flatmap.io/) IT job search based on geo and technology ([github](https://github.com/vadimbakaev/flatmap.io)).
+* [flatmap.io](http://www.flatmap.io/) IT job search based on geo and technology ([github](https://github.com/vadimbakaev/flatmap.io))
+* [roccaprataia.eu](https://www.roccaprataia.eu/) Small-business site build on the yesod/postgres template.
+.
 
 ## Personal web sites
 
